@@ -43,6 +43,7 @@ test:
 	./t/test_remoteasset.sh
 	./t/test_localdirectory.sh
 	./t/test_files_referenced.sh
+	bash ./t/test_changelog.sh
 
 
 .PHONY: all install package test
